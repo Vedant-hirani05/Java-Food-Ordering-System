@@ -1,0 +1,23 @@
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java build files
+*.class
+out/
+target/
+build/
+
+# Generated files
+new1.txt
+vedanthirani_bill.txt
+payment_otp.txt
+
+# Local configuration
+.env
+config.properties
+
+# OS files
+.DS_Store
+Thumbs.db
